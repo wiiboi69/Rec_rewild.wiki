@@ -1,4 +1,6 @@
-### Welcome to the Rec_rewild wiki
+### Welcome to the Rec_rewild Wiki
 ***
 
-this is a working progress server software for rec room 2021
+This is a work-in-progress server software for Rec Room 2021.
+
+
