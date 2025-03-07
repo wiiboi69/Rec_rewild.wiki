@@ -8,7 +8,22 @@
 3. Run `Rec_rewild.exe` to start the server.
 
 # How to Use
-Todo.
+Once you open the server, you will see a tutorial menu.
+
+![image](https://github.com/user-attachments/assets/10ad48ec-dbbb-435f-8e77-73e7305ffc8d)
+
+If this is your first time setting up the server, type **Y** and press **Enter**.
+
+
+![image](https://github.com/user-attachments/assets/6829c700-16a0-40d8-9d95-7e04b7531a06)
+
+To start the server, type **5**.
+
+Now launch the build you downloaded.
+
+![image](https://github.com/user-attachments/assets/8e41dc87-dbdb-4e50-9534-3d32ae554eed)
+
+
 
 # FAQ
 
