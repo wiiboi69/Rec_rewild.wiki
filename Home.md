@@ -1,7 +1,7 @@
 ### Welcome to the Rec_rewild Wiki
 ***
 
-This is a work-in-progress server software for Rec Room 2021.
+This is a server software based on [OpenRec](https://github.com/recroom2016/OpenRec) for Rec Room builds from 2020 to 2022.
 
 # Pages
 
