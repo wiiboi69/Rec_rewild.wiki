@@ -23,5 +23,5 @@ Now launch the build you downloaded.
 
 ![image](https://github.com/user-attachments/assets/8e41dc87-dbdb-4e50-9534-3d32ae554eed)
 
-**If you're experiencing problems with the server check out the [FAQ](https://github.com/wiiboi69/Rec_rewild/wiki/FAQ).
+**If you're experiencing problems with the server check out the [FAQ](https://github.com/wiiboi69/Rec_rewild/wiki/FAQ).**
 
