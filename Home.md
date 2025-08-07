@@ -7,4 +7,6 @@ This is a server software based on [OpenRec](https://github.com/recroom2016/Open
 
 ## [Setting Up Rec_rewild](https://github.com/wiiboi69/Rec_rewild/wiki/Setting-Up-Rec_rewild)
 
+## [Getting a Build](https://github.com/wiiboi69/Rec_rewild/wiki/Builds)
+
 
